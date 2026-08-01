@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📝 Markdown to HTML
+# 🧩 Markdown to HTML
 
 ### Use Markdown to HTML free on ToolAdda — quick, accurate, and browser-based.
 
